@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>World Entrepreneurship Day - Registration</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>World Entrepreneurship Day - Registration</h1>
+    <p>Please fill in the form to register for the event.</p>
+
+    <form id="registrationForm">
+      <label>
+        Full name
+        <input type="text" name="name" id="name" required>
+      </label>
+
+      <label>
+        Email address
+        <input type="email" name="email" id="email" required>
+      </label>
+
+      <label>
+        Organization
+        <input type="text" name="organization" id="organization">
+      </label>
+
+      <label>
+        Role (e.g., Founder, Student, Investor)
+        <input type="text" name="role" id="role">
+      </label>
+
+      <button type="submit">Register</button>
+    </form>
+
+    <div id="message" class="hidden"></div>
+  </main>
+
+  <script src="/script.js"></script>
+</body>
+</html>
